@@ -1,0 +1,6 @@
+{
+  "name": "Party Planner Shopping Agent",
+  "description": "CymbalMart AI party planning and smart shopping agent with hands-free voice control: converts host intent into a curated, budget-conscious shopping list with exact portion math, store-brand swaps, and 1-click cart fulfillment.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
